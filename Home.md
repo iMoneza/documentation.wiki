@@ -11,3 +11,4 @@ Steps to edit documentation.
 Useful links:  
 [Jekyll](https://jekyllrb.com)  
 [Tortoise Git](https://tortoisegit.org/)  
+[Jekyll on Windows](http://jekyll-windows.juthilo.com/)  
