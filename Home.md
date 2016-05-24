@@ -8,6 +8,6 @@ Steps to edit documentation.
 1. Run `jekyll serve` in the directory of your checkout
 1. You will receive a URL in the output, surf to this to validate your content.
 
-Useful links:
+Useful links:  
 [Jekyll](https://jekyllrb.com)  
 [Tortoise Git](https://tortoisegit.org/)  
