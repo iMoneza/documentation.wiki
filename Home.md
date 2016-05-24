@@ -9,5 +9,5 @@ Steps to edit documentation.
 1. You will receive a URL in the output, surf to this to validate your content.
 
 Useful links:
-[Jekyll](https://jekyllrb.com)
-[Tortoise Git](https://tortoisegit.org/)
+[Jekyll](https://jekyllrb.com)  
+[Tortoise Git](https://tortoisegit.org/)  
